@@ -1,5 +1,5 @@
 import java.util.*;
-class Movie_Booking{
+class Demo{
 	public static void main(String[]args){
 		Scanner sc=new Scanner(System.in);
 		System.out.print("Enter Age : ");
