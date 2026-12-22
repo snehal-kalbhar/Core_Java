@@ -12,5 +12,6 @@ class Student{
 class Demo{
 	public static void main(String[]args){
 		Student s1=new Student(1,"A");
+		s1.display();
 	}
 }
